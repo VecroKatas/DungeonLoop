@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3905764640eff224b873a73ea1b9cea3, type: 3}
+  m_Name: RoomEmpty
+  m_EditorClassIdentifier: Assembly-CSharp::RoomTypeData
+  roomType: 0
+  displayName: Empty Room
+  isPlayerPlaceable: 1
+  roomColor: {r: 0.4, g: 0.4, b: 0.4, a: 1}
+  roomPrefab: {fileID: 2422429484699666352, guid: 1f300c83028814347b5e9e9764a3c939, type: 3}
+  dreadCost: 0
+  monster: {fileID: 0}
+  fearOnEntry: 0
+  fearReduction: 0
+  trapDamage: 0
+  isNavigationMagnet: 0

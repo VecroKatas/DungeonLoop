@@ -1,0 +1,35 @@
+# Unity generated — auto-regenerated, never commit
+Library/
+Temp/
+Obj/
+Logs/
+MemoryCaptures/
+UserSettings/
+
+# Build output
+Build/
+Builds/
+WebBuild/
+
+# Claude AI project files
+.claude/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.csproj
+*.sln
+*.user
+*.suo
+*.userprefs
+
+# OS junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Unity asset packages (exported)
+*.unitypackage
+
+# Crashlytics
+crashlytics-build.properties

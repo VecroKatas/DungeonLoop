@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15750c17d7335004fb4687608a9c5223, type: 3}
+  m_Name: Wraith
+  m_EditorClassIdentifier: Assembly-CSharp::MonsterData
+  monsterName: Wraith
+  displayColor: {r: 0.3, g: 0, b: 0.5, a: 1}
+  maxHp: 100
+  atk: 20
+  def: 2
+  spd: 1
+  terror: 20
+  dreadCost: 4

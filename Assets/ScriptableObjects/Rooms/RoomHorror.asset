@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3905764640eff224b873a73ea1b9cea3, type: 3}
+  m_Name: RoomHorror
+  m_EditorClassIdentifier: Assembly-CSharp::RoomTypeData
+  roomType: 4
+  displayName: Horror Room
+  isPlayerPlaceable: 1
+  roomColor: {r: 0.4, g: 0, b: 0.5, a: 1}
+  roomPrefab: {fileID: 2422429484699666352, guid: 4c7070f5b21771d458dd9ded208ae8d3, type: 3}
+  dreadCost: 2
+  monster: {fileID: 0}
+  fearOnEntry: 25
+  fearReduction: 0
+  trapDamage: 0
+  isNavigationMagnet: 0
